@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    
+    </head>
+    <body>
+        <h1>ทดลองเขียน Java Script</h1>
+        <script src="fluke.js"></script>
+        <script>
+            let student = "สมพงษ์";
+            let midterm = 100;
+            let final = 50;
+            let total = midterm + final;
+
+            document.write(student,"<br>คะแนนกลางภาค",midterm ,"<br>คะแนนปลายภาค",final,"<br>คะแนนรวม",total);
+
+            let grade = null;
+            if(total >= 80){
+                grade = "A"  
+            }else if(total >= 75){
+                grade = "B+";
+            }else if(total >= 70){
+                grade = "B";
+            }else if(total >=65){
+                grade = "C+";
+            }else if(total >=60){
+                grade = "C";
+            }else if(total >=55){
+                grade = "D+";
+            }else if(total >=50){
+                grade = "D"
+            }else{
+                grade = "E"
+            }
+            document.write("<h3>เกรด: ",grade,"</h3>")
+        </script>
+    </body>
+</html>
